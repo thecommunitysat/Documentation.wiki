@@ -42,10 +42,7 @@ The main objective is to give a second jump-start to the project to allow all th
 
 ### Project Control : 
 
-     ° Ensure that tensions are not created 
-
-Interfaces/links with others tasks or WPs: All 
-Applicable requirements, standards, regulation constraint
+     ° Ensure that tensions are not created
 
 ### Outputs : 
 
