@@ -11,11 +11,7 @@ WP number : 1
 
 Supplier : Project Manager 
 
-
-
-
-WP Manager(s)
-@Yohan_Hadji
+WP Manager(s) @Yohan_Hadji
 
 
 
