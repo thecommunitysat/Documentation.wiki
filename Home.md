@@ -3,7 +3,7 @@
 # WP1.1 Project management
 
 
-## Project : NOScube, 
+### Project : NOScube 
 
 
 Phase : All
