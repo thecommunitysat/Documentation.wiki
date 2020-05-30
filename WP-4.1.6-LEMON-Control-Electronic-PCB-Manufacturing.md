@@ -2,7 +2,7 @@
 
 Phase : 
 
-WP Title : LEMON Control Electronic PCB Design 
+WP Title : LEMON Control Electronic PCB Manufacturing 
 
 WP number : 4.1.6
 
