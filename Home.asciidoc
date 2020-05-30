@@ -1,51 +1,50 @@
 
-WORK PACKAGE FOR MANAGEMENT
+
+WP1.1 Project management
 Project 
-BATSAT, The Community Sat 
+BATSAT, 
 Phase : All
 
 
 WP Title : 
 Usage of Work Package 
 WP number
-0.1
-Issue : 
+1
+Issue: 
 0
 Date :
 25.02.2020
 Supplier
-Community 
+Project Manager 
 
 
 
 
-WP Manager
-@Rusty @Jake @Yohan_Hadji
+WP Manager(s)
+@Yohan_Hadji
 Start Event
 Project Kick Off
 
 
 End Event
-Launch of our Sat 
+Payload Launch
 
 
 Objectives : 
-To give a second start to the project and allow all those who have been waiting for some time to be able to help on the project 
+The main objective is to give a second jump-start to the project to allow all those who have been waiting for some time to be able to begin their team’s work.
 Task Description : 
 
 Project Management : 
 
      ° Co-ordinate, monitor and control all project activities 
-     ° Ensure coordination & communication between the diffe
-rent teams
-     ° Ensure the writing and the weekly follow-up of the work packages assigned to the different teams.
-
+     ° Ensure coordination & communication between the different teams
+     ° Ensure the writing and the weekly follow-up of the work packages is assigned to the different teams.
 Project Control 
 
-     ° Ensure that tensions are not created within the teams
+     ° Ensure that tensions are not created within or between the teams
 Inputs :
     ° Team’s needs 
-    ° Community’s request 
+    ° Community requests 
 Interfaces/links with others tasks or WPs: All 
 Applicable requirements, standards, regulation constraint
 Outputs : 
