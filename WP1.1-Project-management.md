@@ -1,8 +1,3 @@
-
-
-# WP1.1 Project management
-
-
 ### Project : NOScube 
 
 
