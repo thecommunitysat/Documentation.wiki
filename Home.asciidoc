@@ -2,7 +2,7 @@
 
 WP1.1 Project management
 Project 
-BATSAT, 
+NOScube, 
 Phase : All
 
 
