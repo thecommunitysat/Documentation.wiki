@@ -9,22 +9,12 @@
 Phase : All
 
 
-WP Title : 
-Usage of Work Package 
+WP Title : Project management 
 
 
-WP number
-1
+WP number : 1
 
-
-Issue: 
-0
-Date :
-25.02.2020
-
-
-Supplier
-Project Manager 
+Supplier : Project Manager 
 
 
 
@@ -39,18 +29,18 @@ End Event
 Payload Launch
 
 
-Objectives : 
+### Objectives : 
 The main objective is to give a second jump-start to the project to allow all those who have been waiting for some time to be able to begin their team’s work.
 
-Task Description : 
+## Task Description : 
 
-Project Management : 
+### Project Management : 
 
      ° Co-ordinate, monitor and control all project activities 
      ° Ensure coordination & communication between everybody
      ° Ensure the writing and the weekly follow-up of the work packages is assigned to the different teams.
 
-Project Control : 
+### Project Control : 
 
      ° Ensure that tensions are not created 
 
