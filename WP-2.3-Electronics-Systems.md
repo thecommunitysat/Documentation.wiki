@@ -2,9 +2,9 @@
 
 Phase : All
 
-WP Title : Project management 
+WP Title : Electronics Systems 
 
-WP number : 1
+WP number : 2.3
 
 Supplier : Project Manager 
 
