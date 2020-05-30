@@ -26,17 +26,17 @@ The main objective is to give a second jump-start to the project to allow all th
 
 ### Project Management : 
 
-     ° Co-ordinate, monitor and control all project activities 
-     ° Ensure coordination & communication between everybody
-     ° Ensure the writing and the weekly follow-up of the work packages is assigned to the different teams.
+Co-ordinate, monitor and control all project activities 
+Ensure coordination & communication between everybody
+Ensure the writing and the weekly follow-up of the work packages is assigned to the different teams.
 
 ### Project Control : 
 
-     ° Ensure that tensions are not created
+Ensure that tensions are not created
 
 ### Outputs : 
 
-     ° Work package definitions 
-     ° Meeting minutes 
-     ° Progress reports 
+Work package definitions 
+Meeting minutes 
+Progress reports 
 
