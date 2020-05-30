@@ -21,12 +21,7 @@ Supplier : Project Manager
 
 WP Manager(s)
 @Yohan_Hadji
-Start Event
-Project Kick Off
 
-
-End Event
-Payload Launch
 
 
 ### Objectives : 
