@@ -46,7 +46,8 @@ The main objective is to give a second jump-start to the project to allow all th
 
 Interfaces/links with others tasks or WPs: All 
 Applicable requirements, standards, regulation constraint
-Outputs : 
+
+### Outputs : 
 
      ° Work package definitions 
      ° Meeting minutes 
