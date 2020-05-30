@@ -42,6 +42,7 @@ Payload Launch
 
 Objectives : 
 The main objective is to give a second jump-start to the project to allow all those who have been waiting for some time to be able to begin their team’s work.
+
 Task Description : 
 
 Project Management : 
@@ -49,12 +50,15 @@ Project Management :
      ° Co-ordinate, monitor and control all project activities 
      ° Ensure coordination & communication between the different teams
      ° Ensure the writing and the weekly follow-up of the work packages is assigned to the different teams.
+
 Project Control 
 
      ° Ensure that tensions are not created within or between the teams
+
 Inputs :
     ° Team’s needs 
     ° Community requests 
+
 Interfaces/links with others tasks or WPs: All 
 Applicable requirements, standards, regulation constraint
 Outputs : 
