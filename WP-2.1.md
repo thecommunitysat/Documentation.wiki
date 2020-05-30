@@ -2,7 +2,7 @@
 
 Phase : All
 
-WP Title : Project management 
+WP Title : Power Budget 
 
 WP number : 1
 
