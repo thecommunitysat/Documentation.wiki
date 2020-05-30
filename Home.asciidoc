@@ -1,19 +1,29 @@
 
 
 WP1.1 Project management
+
+
 Project 
 NOScube, 
+
+
 Phase : All
 
 
 WP Title : 
 Usage of Work Package 
+
+
 WP number
 1
+
+
 Issue: 
 0
 Date :
 25.02.2020
+
+
 Supplier
 Project Manager 
 
