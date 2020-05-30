@@ -8,4 +8,4 @@ WP number :
 
 Supplier : Project Manager 
 
-WP Manager(s) 
+WP Manager(s) :
