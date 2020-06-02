@@ -16,13 +16,17 @@ To know how much energy we should be able, to produce, stock and use on the sat
 
 ## Task Description : 
 
-Calculate the maximum solar production capacity on sat over 24 hours, taking into account the budget needed to access overperforming cells, the surface area required and the relative position to the sun. 
+### Calculate the OAP. 
 
-Calculate the necessary energy storage capacity for satellite operation over 24 hours. 
+Calculate the average projected area of the sat. 
 
-Deduce the maximum power allowed for the electronic system of the satellite.
+Calculate the % of the projected area used by solar cell 
 
-Estimation of the number of days of electrical life, taking into account the loss of battery efficiency as a function of the number of cycles. 
+Deduce the OAP for best and worst case (rotation on small face vs rotation on small face) 
+
+Deduce eclipses depending on the solar beta angle (0°= equatorial 90° = polar) 
+
+Batteries capacity should be able to power the sat for one orbit, deduce the batteries capacity. 
 
 
 ### Inputs :
@@ -31,8 +35,8 @@ Estimation of the number of days of electrical life, taking into account the los
 
 
 ### Outputs : 
-Satellite's energy capacity Reports
-Notes on the reliability of the system with respect to the chosen orbit and thus the position in relation to the sun. 
+OAP Report 
+
      
 
 
