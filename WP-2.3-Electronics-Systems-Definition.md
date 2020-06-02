@@ -2,13 +2,9 @@
 
 Phase : All
 
-WP Title : Electronics Systems 
+WP Title : Electronics Systems  / WP number : 2.3
 
-WP number : 2.3
-
-Supplier : Project Manager 
-
-WP Manager(s) : @Yohan_Hadji
+Supplier : Project Manager  / WP Manager(s) : @Yohan_Hadji
 
 
 ### Objectives : 
