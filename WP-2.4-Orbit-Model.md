@@ -2,13 +2,9 @@
 
 Phase : All
 
-WP Title : Orbit Model 
+WP Title : Orbit Model / WP number : 2.4
 
-WP number : 2.4
-
-Supplier : Project Manager 
-
-WP Manager(s) : @Yohan_Hadji
+Supplier : Project Manager / WP Manager(s) : @Yohan_Hadji
 
 
 ## Objectives : 
