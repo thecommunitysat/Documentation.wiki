@@ -32,7 +32,7 @@ Subsystem ConOps
 ### Outputs :
    
  
-Electronics system block diagram
+Electronics system block(s) diagram
 
 
 
