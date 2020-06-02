@@ -25,7 +25,7 @@ FEM simulation and analysis of all mechanical components of the sat, including t
 * sin vibration analysis
 
 ### Inputs :
-  Sat geometry, material properties and possible loads on the sat. NanSat p 153
+Sat geometry, material properties and possible loads on the sat. NanSat p 153
 
 ### Outputs : 
 Mechanical Strength report 
