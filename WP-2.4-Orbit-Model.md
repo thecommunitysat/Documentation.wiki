@@ -12,19 +12,17 @@ WP Manager(s) : @Yohan_Hadji
 
 
 ## Objectives : 
-To determine to orbit in the one the sat will be placed in 
+To determine orbit parameters 
 
 ### Task Description : 
 
 Researching Rocket Labs' Orbiting Opportunities
 
-Creation of a close mathematical model
+Creation of a close matlab model
 
-Calculation of the number of sunshine hours each day 
+GMAT Eclipse Calculation 
 
-Deduction of the longest period without sunshine 
- 
-Calculation of the number of passes over a ground station each day, and of the angular offset between 2 passes. 
+ESA DRAMA de-orbiting calculation
 
 ### Inputs :
 Rocket Labs documentation 
